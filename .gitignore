@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+!.env.docker.example
+storage
+backups
+*.bak.enc
+*.log
+_source_backup
+._source_backup

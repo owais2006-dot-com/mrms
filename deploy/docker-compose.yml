@@ -1,0 +1,37 @@
+# Production stack:  cp deploy/.env.docker.example deploy/.env.docker  (edit)  &&  docker compose --env-file deploy/.env.docker -f deploy/docker-compose.yml up -d --build
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment: { POSTGRES_USER: mrms, POSTGRES_PASSWORD: "${DB_PASSWORD}", POSTGRES_DB: mrms }
+    volumes: [ "pgdata:/var/lib/postgresql/data" ]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U mrms"], interval: 10s, retries: 10 }
+    # NOTE: no ports published: the database is reachable only from the api container.
+  api:
+    build: { context: .., dockerfile: deploy/Dockerfile.api }
+    restart: unless-stopped
+    depends_on: { db: { condition: service_healthy } }
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: "postgres://mrms:${DB_PASSWORD}@db:5432/mrms"
+      JWT_ACCESS_SECRET: "${JWT_ACCESS_SECRET}"
+      CORS_ORIGIN: "https://${DOMAIN}"
+      TRUST_PROXY: "1"
+      STORAGE_DIR: /data/storage
+      BACKUP_DIR: /data/backups
+      BACKUP_REMOTE_DIR: /offsite
+      BACKUP_ENCRYPTION_KEY: "${BACKUP_ENCRYPTION_KEY}"
+      APP_TIMEZONE: "${APP_TIMEZONE:-Asia/Karachi}"
+    volumes:
+      - storage:/data/storage
+      - backups:/data/backups
+      - "${OFFSITE_DIR}:/offsite"     # a SEPARATE disk / network share / cloud mount on the host
+    command: sh -c "node node_modules/node-pg-migrate/bin/node-pg-migrate.js up -m migrations --migration-file-language sql && node dist/server.js"
+  web:
+    build: { context: .., dockerfile: deploy/Dockerfile.web }
+    restart: unless-stopped
+    depends_on: [ api ]
+    environment: { DOMAIN: "${DOMAIN}" }
+    ports: [ "80:80", "443:443" ]
+    volumes: [ "caddy_data:/data" ]
+volumes: { pgdata: {}, storage: {}, backups: {}, caddy_data: {} }

@@ -1,0 +1,20 @@
+# Automatic HTTPS (Let's Encrypt) for a public DOMAIN. For LAN-only use set DOMAIN=:80 and put it behind your own TLS.
+{$DOMAIN:localhost} {
+	encode gzip zstd
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options nosniff
+		X-Frame-Options DENY
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+	handle /api/* {
+		reverse_proxy {$API_UPSTREAM:api:4000}
+	}
+	handle {
+		root * /srv
+		try_files {path} /index.html
+		file_server
+		header /assets/* Cache-Control "public, max-age=31536000, immutable"
+	}
+}

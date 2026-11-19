@@ -1,0 +1,21 @@
+# /etc/systemd/system/mrms-api.service   (bare-metal install; see docs/DEPLOYMENT.md)
+[Unit]
+Description=MRMS API
+After=network.target postgresql.service
+Wants=postgresql.service
+[Service]
+Type=simple
+User=mrms
+WorkingDirectory=/opt/mrms/backend
+EnvironmentFile=/etc/mrms/api.env
+ExecStart=/usr/bin/node dist/server.js
+Restart=always
+RestartSec=3
+# hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/var/lib/mrms /var/backups/mrms /mnt/offsite
+[Install]
+WantedBy=multi-user.target

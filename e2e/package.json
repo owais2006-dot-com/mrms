@@ -1,0 +1,2 @@
+{ "name": "mrms-e2e", "private": true, "type": "module", "scripts": { "smoke": "node smoke-all-pages.mjs", "journeys": "node user-journeys.mjs" },
+  "dependencies": { "@sparticuz/chromium": "^138.0.0", "puppeteer-core": "^24.0.0" } }

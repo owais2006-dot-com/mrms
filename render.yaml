@@ -1,0 +1,83 @@
+# ==============================================================================
+# MRMS — Render.com Infrastructure-as-Code Blueprint (Free Tier)
+# ==============================================================================
+services:
+  # ----------------------------------------------------------------------------
+  # Backend API Web Service (Free Tier)
+  # Note: Render free web services spin down after 15 min of inactivity.
+  # First request after spin-down takes ~45-50s to wake up.
+  # ----------------------------------------------------------------------------
+  - type: web
+    name: mrms-backend
+    runtime: node
+    plan: free
+    region: singapore # Closest low-latency region to Pakistan (ap-southeast-1)
+    rootDir: backend
+    buildCommand: npm install && npm run build
+    startCommand: npm run migrate:cloud && npm run start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: DATABASE_URL
+        sync: false # Enter your Supabase session pooler connection string in Render Dashboard
+      - key: DIRECT_DATABASE_URL
+        sync: false # Enter your Supabase direct connection string in Render Dashboard
+      - key: DB_SSL
+        value: auto
+      - key: DB_POOL_MAX
+        value: 10
+      - key: JWT_ACCESS_SECRET
+        generateWith: 48
+      - key: ACCESS_TOKEN_TTL_MINUTES
+        value: 15
+      - key: REFRESH_TOKEN_TTL_DAYS
+        value: 30
+      - key: CORS_ORIGIN
+        sync: false # Set to your frontend domain (e.g. https://mrms.vercel.app)
+      - key: COOKIE_SAMESITE
+        value: none # Required for cross-origin cookie authentication
+      - key: TRUST_PROXY
+        value: "1"
+      - key: STORAGE_DRIVER
+        value: supabase
+      - key: SUPABASE_URL
+        sync: false # e.g. https://your-project.supabase.co
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false # Secret key from Supabase Dashboard -> Settings -> API
+      - key: SUPABASE_BUCKET
+        value: mrms-documents
+      - key: APP_TIMEZONE
+        value: Asia/Karachi
+      - key: SCHEDULER
+        value: "on"
+
+  # ----------------------------------------------------------------------------
+  # Frontend Static Site (Optional: Can also be deployed on Vercel or Cloudflare Pages)
+  # ----------------------------------------------------------------------------
+  - type: web
+    name: mrms-frontend
+    runtime: static
+    plan: free
+    region: singapore
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    autoDeploy: true
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_URL
+        sync: false # Set to https://mrms-backend.onrender.com

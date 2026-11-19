@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#grad)"/>
+  <!-- Storefront building outline -->
+  <path d="M116 210 L256 120 L396 210 L396 392 C396 404 386 414 374 414 L138 414 C126 414 116 404 116 392 Z" fill="#ffffff" fill-opacity="0.15" stroke="#ffffff" stroke-width="16" stroke-linejoin="round"/>
+  <!-- Awning roof -->
+  <path d="M96 210 L416 210 L396 270 L116 270 Z" fill="#ffffff" fill-opacity="0.9"/>
+  <!-- Columns -->
+  <rect x="156" y="270" width="36" height="136" rx="6" fill="#ffffff"/>
+  <rect x="238" y="270" width="36" height="136" rx="6" fill="#ffffff"/>
+  <rect x="320" y="270" width="36" height="136" rx="6" fill="#ffffff"/>
+  <!-- Sign / Badge -->
+  <circle cx="256" cy="180" r="28" fill="#4f46e5"/>
+  <text x="256" y="190" font-family="system-ui, sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">H</text>
+</svg>
