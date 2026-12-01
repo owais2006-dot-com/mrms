@@ -1,291 +1,253 @@
 Market Rent Management System (MRMS)
 
-A Secure, AI-Integrated Market Rental & Financial Management Platform
+A Secure, AI-Integrated Property & Rental Management Platform
 
-<p align="center">
-  **A Real-World Client Project | Custom Built | Successfully Delivered**
-</p>---
-
-About the Project
-
-The Market Rent Management System (MRMS) is a full-stack web application developed as a custom software solution for a real-world private client.
-
-The system was designed to digitize and simplify the daily operations of a commercial rental market, replacing manual record-keeping with a centralized digital management platform.
-
-It provides a complete solution for managing markets, shops, stalls, tenants, rental contracts, monthly rent collection, payments, expenses, financial records, reports, and receipts.
-
-The project was developed according to the client's actual business requirements, with a focus on usability, financial accuracy, security, and reliable data management.
-
-This is not just a demo or academic project. It was developed for a real client and successfully delivered.
-
-Project Information
-
-Detail| Description
-Project Name| Market Rent Management System
-Abbreviation| MRMS
-Project Type| Real-World Client Project
-Development Type| Custom Software Development
-Client| Private Client
-Client Requirements| Custom Business Requirements
-Project Status| Successfully Delivered
-Application Type| Full-Stack Web Application
-Access Model| Private, Single-Owner System
-Currency| Pakistani Rupee (PKR)
-Timezone| Asia/Karachi
+Project Type: Real-World Client Project
+Development: Custom Full-Stack Software Solution
+Client: Private Client
+Status: Successfully Developed and Delivered
 
 ---
 
-Key Features
+Project Overview
 
-1. Dashboard & Analytics
+The Market Rent Management System (MRMS) is a full-stack web application developed as a custom software solution for a real-world private client.
+
+The primary objective of this project was to digitize and streamline commercial market rental operations by replacing traditional manual record-keeping with a centralized, secure, and efficient management platform.
+
+Developed around the client's operational requirements, MRMS provides an integrated environment for managing markets, shops, stalls, tenants, rental agreements, monthly rent collection, payments, expenses, financial records, and reporting.
+
+The platform combines modern web technologies, structured database management, security-focused development practices, and integrated AI functionality to address practical business challenges.
+
+Unlike a demonstration or practice application, MRMS was developed for an actual client, customized according to real business requirements, and successfully delivered.
+
+---
+
+Project Objectives
+
+- Digitize commercial rental and property management operations.
+- Centralize tenant, shop, stall, and rental records.
+- Simplify monthly rent collection and payment tracking.
+- Improve financial transparency and expense monitoring.
+- Maintain accurate rental histories and outstanding balances.
+- Generate professional receipts and financial reports.
+- Protect sensitive business and tenant information.
+- Provide an efficient, owner-controlled management environment.
+
+---
+
+Core Features
+
+1. Dashboard & Business Analytics
 
 - Centralized management dashboard.
-- Total markets, shops, stalls, and tenants overview.
-- Occupied and vacant unit statistics.
-- Monthly rental summaries.
-- Payment and outstanding balance overview.
-- Financial performance indicators.
-- Quick access to important management sections.
+- Total markets, shops, stalls, and tenant statistics.
+- Occupied and vacant property overview.
+- Monthly rental collection summaries.
+- Outstanding balance indicators.
+- Financial performance overview.
+- Quick access to essential operations.
 
 2. Market & Property Management
 
-- Create and manage multiple markets.
-- Organize markets into sections.
-- Manage shops and stalls.
-- Generate multiple units in bulk.
-- Track occupied and vacant units.
-- Filter units by status.
-- Search and locate properties quickly.
-- Maintain individual unit records and rental history.
+- Multiple market management.
+- Market section organization.
+- Shop and stall management.
+- Bulk unit generation.
+- Occupancy and vacancy tracking.
+- Advanced search and filtering.
+- Individual property records.
+- Unit rental history.
 
 3. Tenant Management
 
-- Add and manage tenant profiles.
-- Store tenant contact information.
-- Maintain CNIC information.
-- Upload and manage private tenant documents.
-- Assign tenants to shops and stalls.
-- Support tenants associated with multiple units.
-- View tenant rental history.
-- Track outstanding balances.
-- Maintain tenant activity records.
+- Complete tenant profiles.
+- CNIC and contact information management.
+- Private document management.
+- Multiple property assignments.
+- Tenant rental history.
+- Payment and outstanding balance tracking.
+- Tenant activity records.
 
 4. Rental & Contract Management
 
-- Create and manage rental contracts.
-- Track contract start and end dates.
-- Automatically identify available units during assignment.
-- Manage monthly rental amounts.
-- Generate monthly rent records.
-- Support prorated rent calculations.
-- Track rent increases and rental changes.
-- Maintain contract and unit history.
+- Rental agreement management.
+- Contract start and end date tracking.
+- Monthly rent configuration.
+- Automated rent record generation.
+- Prorated rental calculations.
+- Rental history management.
+- Contract and property assignment tracking.
 
-5. Rent Collection & Payment Management
+5. Rent Collection & Payment Processing
 
-- Dedicated rent collection workflow.
-- Record full and partial payments.
-- Support multiple payment methods.
-- Allocate payments against rental obligations.
-- Track outstanding rent.
-- Maintain previous arrears.
-- Support installment arrangements.
-- Manage advance rent credits.
-- Track security deposits separately.
-- Generate payment records and receipts.
-- Maintain payment history.
+- Centralized rent collection workflow.
+- Full and partial payment support.
+- Multiple payment methods.
+- Payment allocation.
+- Outstanding rent calculations.
+- Previous arrears management.
+- Installment arrangements.
+- Advance rent credit management.
+- Security deposit tracking.
+- Complete payment history.
 
 6. Financial Management
 
-- Daily rental collection tracking.
+- Daily rent collection tracking.
 - Monthly and yearly financial summaries.
 - Expense management.
-- Cashbook management.
-- Cash and bank transaction tracking.
-- Daily financial reconciliation.
-- Outstanding balance monitoring.
-- Advance credit tracking.
-- Security deposit records.
-- Income and expense reporting.
+- Digital cashbook.
+- Cash and bank transaction records.
+- Financial reconciliation.
+- Income and expense monitoring.
 - Owner financial profile.
+- Outstanding balance analysis.
 
-7. AI Assistant Integration
+7. Integrated AI Assistant
 
-MRMS includes an integrated AI Assistant to provide an additional intelligent interaction layer within the rental management platform.
+- AI Assistant integrated into the application.
+- AI-powered interaction through the existing implemented functionality.
+- Integration of AI capabilities into a practical business management workflow.
 
-The existing AI functionality is part of the application and is presented as an integrated AI capability rather than a separately trained machine learning model.
-
-Note: The AI Assistant uses the existing implemented functionality. No claim of custom model training or independent ML model development is made.
+The AI component represents an existing application integration. It is not presented as a custom-trained machine learning model.
 
 8. Receipt Generation & Sharing
 
-- Automatic receipt generation.
+- Automated receipt generation.
 - Professional A4 receipt format.
 - Thermal receipt support.
 - 80mm and 58mm receipt layouts.
-- Receipt identification numbers.
+- Unique receipt identification.
 - Tenant and property details.
-- Payment and outstanding balance details.
-- Advance credit information.
-- Received-by information.
+- Payment and balance information.
 - PDF receipt generation.
 - WhatsApp sharing workflow.
 
 9. Reports & Data Management
 
 - Rental collection reports.
-- Tenant reports.
-- Market and unit reports.
+- Tenant and property reports.
 - Outstanding and overdue reports.
 - Expense reports.
 - Cashbook reports.
 - Financial summaries.
 - CSV import and export.
-- Data backup and recovery capabilities.
+- Backup and recovery capabilities.
 
-10. Tenant & Unit Tracking
+10. Rental History & Tracking
 
 - 12-month rental status tracking.
-- Paid, partial, late, overdue, and missing rent indicators.
-- Monthly payment breakdown.
-- Tenant rental performance overview.
-- Individual unit rental history.
+- Paid, partial, late, overdue, and missing payment indicators.
+- Monthly rental breakdown.
+- Tenant payment history.
+- Individual unit rental tracking.
 - Historical rental records.
 
-11. Notifications & Activity Monitoring
+11. Activity Monitoring & Notifications
 
-- Important activity notifications.
-- Rental and payment-related updates.
+- Application notifications.
+- Payment-related activity updates.
 - Audit logs.
-- Activity history.
+- Record activity history.
 - Recycle bin functionality.
 - Record restoration support.
 
 ---
 
-Cybersecurity & Data Protection
+Cybersecurity & Application Security
 
-Security was considered during the development of MRMS, particularly because the application handles sensitive tenant information and financial records.
+Security was an important consideration throughout the development process because MRMS handles sensitive tenant information, authentication credentials, private documents, and financial records.
 
-The implementation includes the following security-related mechanisms:
+The implemented security mechanisms include:
 
-- Argon2id password hashing.
-- JWT-based authentication.
-- Access-token and refresh-token workflow.
-- CSRF protection mechanisms.
-- Parameterized SQL queries.
-- Backend-controlled access to private documents.
-- Private document storage.
-- Role-restricted single-owner access model.
-- Audit logging.
-- Data backup and recovery mechanisms.
+- Argon2id: Secure password hashing.
+- JWT Authentication: Token-based authentication.
+- Refresh Token Workflow: Session renewal mechanism.
+- CSRF Protection: Protection against cross-site request forgery.
+- Parameterized SQL Queries: Reduced SQL injection risk.
+- Private Document Storage: Restricted access to sensitive documents.
+- Backend Access Controls: Sensitive operations handled by the server.
+- Audit Logging: Activity tracking for accountability.
+- Single-Owner Access Model: Centralized owner-controlled access.
 
-Security Design
+The application follows a private single-owner architecture without public registration or unnecessary staff-level accounts.
 
-MRMS follows a private, single-owner access model.
-
-- No public user registration.
-- No unnecessary staff or manager accounts.
-- Owner-controlled application access.
-- Sensitive operations handled through the backend.
-- Private tenant documents are not intended for public access.
-
-Security features and controls should be independently tested in the deployed environment before making production security guarantees.
+Security mechanisms are implementation details, not a claim of independent security certification or a guarantee that the application is vulnerability-free.
 
 ---
 
 Technology Stack
 
-Frontend
-
-- React 19
-- TypeScript
-- Vite
-- Tailwind CSS
-- TanStack Query
-
-Backend
-
-- Node.js
-- Express.js
-- TypeScript
-- REST API architecture
-
-Database & Storage
-
-- PostgreSQL
-- Supabase PostgreSQL
-- Supabase Private Storage
-- Raw SQL
-- node-pg-migrate
-
-Security & Additional Technologies
-
-- Argon2id
-- JSON Web Tokens (JWT)
-- CSRF protection
-- Puppeteer
-- PDF generation
-- CSV import/export
+Category| Technologies
+Frontend| React 19, TypeScript
+Build Tool| Vite
+Styling| Tailwind CSS
+Data Fetching| TanStack Query
+Backend| Node.js, Express.js
+Backend Language| TypeScript
+Database| PostgreSQL
+Database Management| Raw SQL, node-pg-migrate
+Database Platform| Supabase PostgreSQL
+Document Storage| Supabase Private Storage
+Authentication| JWT
+Password Security| Argon2id
+PDF Generation| Puppeteer
+Data Exchange| REST APIs, CSV
 
 ---
 
 System Architecture
 
-The application follows a frontend-backend-database architecture.
+MRMS follows a modular full-stack architecture that separates the user interface, backend business logic, authentication, database operations, and document management.
 
 flowchart TD
     A[Owner / Super Admin] --> B[React Frontend]
     B --> C[Express REST API]
     C --> D[Authentication & Security]
-    C --> E[Business Logic]
+    C --> E[Business Logic Layer]
     E --> F[PostgreSQL Database]
     E --> G[Private Document Storage]
-    E --> H[Receipt & PDF Generation]
+    E --> H[PDF & Receipt Generation]
     E --> I[AI Assistant Integration]
     F --> J[Reports & Analytics]
 
 Application Workflow
 
 1. The owner accesses the application.
-2. The frontend communicates with the backend through REST APIs.
-3. The backend validates authentication and requests.
-4. Business logic processes rental and financial operations.
-5. Data is stored and retrieved from the database.
-6. The application displays updated information and generates reports or receipts.
+2. The frontend communicates with backend REST APIs.
+3. The backend validates requests and authentication.
+4. Business logic processes rental, payment, and financial operations.
+5. Application data is stored and retrieved from PostgreSQL.
+6. Reports, receipts, and updated management information are presented through the interface.
 
 ---
 
-Installation & Local Development
+Local Development Setup
 
 Prerequisites
 
-Install the following:
-
 - Node.js
 - npm
-- PostgreSQL database
+- PostgreSQL
 - Git
 
-1. Clone the Repository
+Clone Repository
 
 git clone https://github.com/owais2006-dot-com/YOUR-REPOSITORY.git
-
 cd YOUR-REPOSITORY
 
-Replace "YOUR-REPOSITORY" with the actual GitHub repository name.
-
-2. Install Backend Dependencies
+Install Backend Dependencies
 
 npm install --prefix backend
 
-3. Install Frontend Dependencies
+Install Frontend Dependencies
 
 npm install --prefix frontend
 
-4. Configure Environment Variables
+Configure Environment Variables
 
-Create the required environment configuration files according to the project's backend and frontend environment variable definitions.
+Configure the required backend and frontend environment variables according to the project's configuration.
 
 Example placeholders:
 
@@ -294,157 +256,95 @@ JWT_SECRET=your_secure_secret
 SUPABASE_URL=your_supabase_url
 SUPABASE_SERVICE_ROLE_KEY=your_private_service_key
 
-Use the actual variable names required by the application. Never publish real credentials or secret keys.
+Use the actual variable names required by the application. Never commit real credentials or secret keys.
 
-5. Start the Backend
+Run Backend
 
 npm run dev --prefix backend
 
-6. Start the Frontend
+Run Frontend
 
-Open another terminal:
+Open a separate terminal:
 
 npm run dev --prefix frontend
 
-7. Open the Application
+Access Application
 
-Frontend:
+Service| Local URL
+Frontend| http://localhost:5173
+Backend| http://localhost:4000
 
-http://localhost:5173
-
-Backend:
-
-http://localhost:4000
-
-Important: Database configuration, migrations, owner setup, and private storage configuration must be completed before the application can operate correctly.
+Note: Database configuration, migrations, owner initialization, and private storage setup must be completed before running the application.
 
 ---
 
-Screenshots
+Project Screenshots
 
-Add actual application screenshots in the following directory:
+Application screenshots can be added to "docs/screenshots/" and displayed here.
 
-docs/
-└── screenshots/
-    ├── dashboard.png
-    ├── market-management.png
-    ├── tenant-management.png
-    ├── rent-collection.png
-    ├── receipt-generation.png
-    ├── financial-reports.png
-    ├── ai-assistant.png
-    └── security-audit-logs.png
-
-Display screenshots in this section:
-
-Dashboard
-
-"MRMS Dashboard" (docs/screenshots/dashboard.png)
-
-Market Management
-
-"Market Management" (docs/screenshots/market-management.png)
-
-Tenant Management
-
-"Tenant Management" (docs/screenshots/tenant-management.png)
-
-Rent Collection
-
-"Rent Collection" (docs/screenshots/rent-collection.png)
-
-Receipt Generation
-
-"Receipt Generation" (docs/screenshots/receipt-generation.png)
-
-Financial Reports
-
-"Financial Reports" (docs/screenshots/financial-reports.png)
-
-AI Assistant
-
-"AI Assistant" (docs/screenshots/ai-assistant.png)
-
-Replace these placeholders with genuine screenshots from the delivered application. Remove any image entry for which a screenshot is not available.
+Module| Screenshot
+Dashboard| "dashboard.png"
+Market Management| "market-management.png"
+Tenant Management| "tenant-management.png"
+Rent Collection| "rent-collection.png"
+Receipt Generation| "receipt-generation.png"
+Financial Reports| "financial-reports.png"
+AI Assistant| "ai-assistant.png"
+Security & Audit Logs| "security-audit-logs.png"
 
 ---
 
-Development Challenges & Learning Outcomes
+Real-World Client Delivery
 
-Developing MRMS for a real-world client provided practical experience in:
+MRMS was developed specifically for a private client to address practical commercial rental management challenges.
 
-- Understanding real business requirements.
-- Designing a full-stack application.
-- Building REST APIs.
-- Database design and management.
-- Implementing authentication and security controls.
-- Managing complex rental and payment workflows.
-- Handling financial calculations and transaction records.
-- Generating PDF documents and receipts.
-- Integrating AI functionality into an existing application.
-- Debugging and resolving application issues.
-- Testing application workflows.
-- Delivering software according to client requirements.
+The development process included:
 
----
+- Understanding and analyzing actual client requirements.
+- Planning the application structure and workflows.
+- Designing the frontend interface.
+- Developing backend services and APIs.
+- Implementing database operations.
+- Integrating rental and financial management modules.
+- Implementing security-related mechanisms.
+- Integrating the existing AI Assistant functionality.
+- Refining application workflows according to business requirements.
+- Preparing the completed solution for client delivery.
 
-Future Improvements
-
-Potential areas for future development include:
-
-- Enhanced financial analytics.
-- More advanced AI-assisted reporting.
-- Automated reminders and notifications.
-- Additional backup automation.
-- Further security testing and monitoring.
-- Expanded business intelligence capabilities.
-
-These are possible future enhancements and are not represented as already completed features.
+Outcome: A centralized digital management platform designed to simplify rental operations, improve financial record management, and reduce dependency on manual processes.
 
 ---
 
-Project Structure
+Key Learning Outcomes
 
-MRMS/
-│
-├── backend/
-│   ├── src/
-│   ├── migrations/
-│   ├── package.json
-│   └── ...
-│
-├── frontend/
-│   ├── src/
-│   ├── public/
-│   ├── package.json
-│   └── ...
-│
-├── docs/
-│   └── screenshots/
-│
-├── README.md
-└── ...
+This project provided practical experience in:
 
-The structure above is a simplified overview. Actual folders may vary.
+- Full-stack application development.
+- Real-world software requirement analysis.
+- REST API development.
+- Database architecture and management.
+- Authentication and application security.
+- Secure handling of sensitive information.
+- Financial transaction workflows.
+- PDF generation and document management.
+- AI integration.
+- Application debugging and testing.
+- Client-oriented software development and delivery.
 
 ---
 
-Client Delivery
+Future Development Opportunities
 
-MRMS was developed as a custom solution for a private client, based on real operational requirements.
+Potential areas for future enhancement include:
 
-The development process involved:
+- Advanced AI-assisted business analytics.
+- Automated rental reminders.
+- Enhanced financial intelligence.
+- Expanded monitoring and reporting.
+- Additional security testing.
+- Further backup and recovery automation.
 
-- Requirement understanding.
-- Feature planning.
-- Frontend and backend development.
-- Database integration.
-- Business workflow implementation.
-- Security-focused development.
-- Application refinement.
-- Client-oriented delivery.
-
-Project Outcome: A centralized digital platform for managing commercial market rentals, tenants, payments, expenses, and financial records.
+These are potential improvements and are not represented as currently completed features.
 
 ---
 
@@ -454,11 +354,10 @@ Owais Nadeem
 
 Computer Science Student | Cybersecurity Enthusiast | Full-Stack Developer
 
-GitHub: "owais2006-dot-com" (https://github.com/owais2006-dot-com)
+- GitHub: https://github.com/owais2006-dot-com
+- LinkedIn: Add your LinkedIn profile URL
 
-LinkedIn: Add your LinkedIn profile URL here.
-
-Areas of Interest:
+Areas of Interest
 
 - Cybersecurity
 - Application Security
@@ -470,30 +369,34 @@ Areas of Interest:
 
 Security & Privacy Notice
 
-This repository must not contain:
+This project involves sensitive business and tenant information.
 
-- ".env" files or API credentials.
-- Database passwords.
-- Private encryption keys.
+The public repository must not contain:
+
+- Environment files or API credentials.
+- Database passwords or private keys.
 - Real client database backups.
 - Tenant CNIC information.
 - Personal phone numbers.
 - Private tenant documents.
-- Client financial records.
+- Confidential financial records.
 
-Always use sanitized demo data for public demonstrations.
-
----
-
-License
-
-This project was developed as a custom client solution.
-
-Unless a separate open-source license is explicitly provided, all rights and permissions remain subject to the applicable client agreement. Do not assume permission to reuse or redistribute private client code or data.
+Only sanitized screenshots and demonstration data should be used in public documentation.
 
 ---
 
-<p align="center">
-  **Built with dedication, problem-solving, and a focus on real-world requirements.**MRMS — Market Rent Management System
+License & Usage
+
+MRMS was developed as a custom client project.
+
+The source code and associated materials should be used, modified, or redistributed only with the appropriate authorization from the relevant rights holder and subject to the client agreement.
+
+---
+
+<p align="center">MARKET RENT MANAGEMENT SYSTEM
+
+Built to solve real-world business challenges through secure and practical software development.
+
+Designed • Developed • Delivered
 
 </p>
